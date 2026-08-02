@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+*.joblib
+.ipynb_checkpoints/
+.venv/
+virtual_env/
+.env
